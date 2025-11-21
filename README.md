@@ -1,0 +1,1 @@
+I’ve been sharpening my SQL skills and recently completed a project for NexaTech, a fast-growing technology consulting firm that provides software development, data analytics, and digital transformation services to clients across Africa and beyond, in collaboration with Nebiant Analytics.
